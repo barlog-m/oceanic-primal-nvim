@@ -168,3 +168,6 @@ vim.api.nvim_set_hl(0, "RedrawDebugClear",      { fg = colors.black, bg = colors
 vim.api.nvim_set_hl(0, "RedrawDebugComposed",   { fg = colors.black, bg = colors.green })
 vim.api.nvim_set_hl(0, "RedrawDebugRecompose",  { fg = colors.black, bg = colors.red })
 
+vim.api.nvim_set_hl(0, "@lsp.type.namespace",   { link = "Type" })
+vim.api.nvim_set_hl(0, "cppAttribute",          { link = "Macro" })
+
